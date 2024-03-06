@@ -39,7 +39,7 @@
 
 -Should have atleast 1 number.
 
-=>[a-z0-9]{3-20}
+=>[a-z0-9]{3,20}
 
 
 **4.Mobile No.:**
@@ -48,13 +48,13 @@
 
 -Should include the "+" special characters.
 
-=>(+){10,12}
+=>\+\d{10,12}
 
 **5.DateOfBirth:**
 
 -Format:YYYY-MM-DD
 
-=>{4}{2}{2}
+=>\d{4}-\d{2}-\d{2}
 
 **8.Name:**
 
@@ -64,11 +64,12 @@
 
 =>[a-zA-Z]{3,20}
 
+
 **9.Credit Card Number **
+-only digits and is between 13 to 16 characters in length.
 
--Should have 13 to 16 digits.
+=>[0-9]{13,16}
 
-=>{13,16}
 
 **10.ifscCode**
 
@@ -78,7 +79,8 @@
 
 -The last 6 characters represent the branch code .
 
-=>[A-Z]{4}(0)[A-Z0-9]{6}
+=>[A-Z]{4}0[A-Z0-9]{6}
+
 
 
 
