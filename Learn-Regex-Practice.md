@@ -65,7 +65,8 @@
 =>[a-zA-Z]{3,20}
 
 
-**9.Credit Card Number **
+**9.Credit Card Number:**
+
 -only digits and is between 13 to 16 characters in length.
 
 =>[0-9]{13,16}
