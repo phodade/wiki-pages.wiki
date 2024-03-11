@@ -76,7 +76,7 @@ StringBuffer offers several methods to manipulate strings:
 * Therefore this class is designed for use as a drop-in replacement for StringBuffer in places where the StringBuffer was being used by a single thread (as is generally the case).
 
 
-****Example of using StringBuilder :
+**Example of using StringBuilder :**
 
 public class StringBuilderExample
  {
