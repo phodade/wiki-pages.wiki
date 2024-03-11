@@ -1,8 +1,7 @@
 ## **1.What is StringBuffer?**
 
 * StringBuffer is a class in Java that represents a mutable sequence of characters. 
-* 
-provides an alternative to the immutable String class, allowing you to modify the contents of a string without creating a new object every time.
+* provides an alternative to the immutable String class, allowing you to modify the contents of a string without creating a new object every time.
 
 **Here are some important features and methods of the StringBuffer class:**
 
@@ -115,6 +114,9 @@ public class StringBuilderExample
 * Use StringBuilder when you need to efficiently manipulate strings in a single-threaded environment, especially for tasks like string concatenation or building strings dynamically, without the overhead of synchronization.
 
 ## **6.What are available methods for StringBuilder**
+
+
+StringBuilder offers several methods to manipulate strings:
 
 1)append() 
 
