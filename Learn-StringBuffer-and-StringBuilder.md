@@ -4,7 +4,7 @@ StringBuffer is a class in Java that represents a mutable sequence of characters
 
 It provides an alternative to the immutable String class, allowing you to modify the contents of a string without creating a new object every time.
 
-****Here are some important features and methods of the StringBuffer class:
+**Here are some important features and methods of the StringBuffer class:**
 
 * StringBuffer objects are mutable, meaning that you can change the contents of the buffer without creating a new object.
 
@@ -19,11 +19,15 @@ It provides an alternative to the immutable String class, allowing you to modify
 * The reverse() method is used to reverse the order of the characters in the buffer.
 
 
-****Example of using StringBuffer to concatenate strings:
+**Example of using StringBuffer to concatenate strings:**
 
-public class StringBufferExample {
+public class StringBufferExample 
+{
+
     public static void main(String[] args)
+
     {
+
         StringBuffer sb = new StringBuffer();
         sb.append("Hello");
         sb.append(" ");
