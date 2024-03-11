@@ -22,15 +22,20 @@ It provides an alternative to the immutable String class, allowing you to modify
 **Example of using StringBuffer to concatenate strings:**
 
 public class StringBufferExample 
+
 {
+
 public static void main(String[] args)
+
     {
+
         StringBuffer sb = new StringBuffer();
         sb.append("Hello");
         sb.append(" ");
         sb.append("world");
         String message = sb.toString();
         System.out.println(message);
+
     }
 }
 
@@ -59,18 +64,25 @@ StringBuffer offers several methods to manipulate strings:
 
 ## **4.What is StringBuilder?**
 
-*StringBuilder in Java represents a mutable sequence of characters.
-* Since the String Class in Java creates an immutable sequence of characters, the StringBuilder class provides an alternative to String Class, as it creates a mutable sequence of characters.
-The function of StringBuilder is very much similar to the StringBuffer class, as both of them provide an alternative to String Class by making a mutable sequence of characters.
-However, the StringBuilder class differs from the StringBuffer class on the basis of synchronization. 
-The StringBuilder class provides no guarantee of synchronization whereas the StringBuffer class does.
-Therefore this class is designed for use as a drop-in replacement for StringBuffer in places where the StringBuffer was being used by a single thread (as is generally the case).
+* StringBuilder in Java represents a mutable sequence of characters.
+
+* Since the String Class in Java creates an immutable sequence of characters, the StringBuilder class provides an alternative to String Class, as it * * creates a mutable sequence of characters.
+
+* The function of StringBuilder is very much similar to the StringBuffer class, as both of them provide an alternative to String Class by making a mutable sequence of characters.
+
+* However, the StringBuilder class differs from the StringBuffer class on the basis of synchronization. 
+
+* The StringBuilder class provides no guarantee of synchronization whereas the StringBuffer class does.
+
+* Therefore this class is designed for use as a drop-in replacement for StringBuffer in places where the StringBuffer was being used by a single thread (as is generally the case).
 
 
 ****Example of using StringBuilder :
 
-public class StringBuilderExample {
-    public static void main(String[] args) {
+public class StringBuilderExample
+ {
+    public static void main(String[] args) 
+{
         StringBuilder sb = new StringBuilder();
         sb.append("Hello");
         sb.append(" ");
@@ -86,9 +98,12 @@ public class StringBuilderExample {
 }
 
 ## **5.When to use StringBuilder**
-Strings should always be used unless string builders offer an advantage in terms of simpler code (see the sample program at the end of this section) or better performance.
-For example, if you need to concatenate a large number of strings, appending to a StringBuilder object is more efficient.
-Use StringBuilder when you need to efficiently manipulate strings in a single-threaded environment, especially for tasks like string concatenation or building strings dynamically, without the overhead of synchronization.
+
+* Strings should always be used unless string builders offer an advantage in terms of simpler code (see the sample program at the end of this section) or better performance.
+
+* For example, if you need to concatenate a large number of strings, appending to a StringBuilder object is more efficient.
+
+* Use StringBuilder when you need to efficiently manipulate strings in a single-threaded environment, especially for tasks like string concatenation or building strings dynamically, without the overhead of synchronization.
 
 ## **6.What are available methods for StringBuilder**
 
