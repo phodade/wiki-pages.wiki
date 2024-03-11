@@ -23,11 +23,8 @@ It provides an alternative to the immutable String class, allowing you to modify
 
 public class StringBufferExample 
 {
-
-    public static void main(String[] args)
-
+public static void main(String[] args)
     {
-
         StringBuffer sb = new StringBuffer();
         sb.append("Hello");
         sb.append(" ");
@@ -38,22 +35,32 @@ public class StringBufferExample
 }
 
 ## **2.When to use StringBuffer**
-If the Object value can change and will only be accessed from a single thread, use a StringBuilder because StringBuilder is unsynchronized.
-In case the Object value can change, and will be modified by multiple threads, use a StringBuffer because StringBuffer is synchronized.
-Use StringBuffer when you need to efficiently modify strings, especially within loops or in a multithreaded environment, due to its mutable and thread-safe nature.
+
+* If the Object value can change and will only be accessed from a single thread, use a StringBuilder because StringBuilder is unsynchronized.
+
+* In case the Object value can change, and will be modified by multiple threads, use a StringBuffer because StringBuffer is synchronized.
+
+* Use StringBuffer when you need to efficiently modify strings, especially within loops or in a multithreaded environment, due to its mutable and thread-safe nature.
 
 ## **3.What are available methods for StringBuffer**
+
 StringBuffer offers several methods to manipulate strings:
+
 1)append()
+
 2)insert()
+
 3)delete()
+
 4)reverse()
-5)replace().
+
+5)replace()
 
 
 ## **4.What is StringBuilder?**
-StringBuilder in Java represents a mutable sequence of characters.
-Since the String Class in Java creates an immutable sequence of characters, the StringBuilder class provides an alternative to String Class, as it creates a mutable sequence of characters.
+
+*StringBuilder in Java represents a mutable sequence of characters.
+* Since the String Class in Java creates an immutable sequence of characters, the StringBuilder class provides an alternative to String Class, as it creates a mutable sequence of characters.
 The function of StringBuilder is very much similar to the StringBuffer class, as both of them provide an alternative to String Class by making a mutable sequence of characters.
 However, the StringBuilder class differs from the StringBuffer class on the basis of synchronization. 
 The StringBuilder class provides no guarantee of synchronization whereas the StringBuffer class does.
