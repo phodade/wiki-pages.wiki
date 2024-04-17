@@ -1,6 +1,6 @@
 # **How to Export & import Virtual box virtual machine**
 
-1. Export virtual machine
+1.Export virtual machine
 
 2.delete this virtual machine
 
