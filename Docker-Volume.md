@@ -98,7 +98,7 @@ $ docker volume rm my-vol
 
 
 
- **Share data between machines  **
+### Share data between machines
 
 When building fault-tolerant applications, you may need to configure multiple replicas of the same service to have access to the same files.
 
